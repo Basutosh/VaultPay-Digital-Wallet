@@ -1,0 +1,22 @@
+
+# Environment & secrets
+.env
+**/.env
+*.env.local
+
+# Java / Maven
+target/
+**/target/
+*.jar
+
+# Node / Vite
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
